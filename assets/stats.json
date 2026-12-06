@@ -5,38 +5,6 @@
       {
         "contributionDays": [
           {
-            "date": "2025-11-30",
-            "contributionCount": 0
-          },
-          {
-            "date": "2025-12-01",
-            "contributionCount": 0
-          },
-          {
-            "date": "2025-12-02",
-            "contributionCount": 1
-          },
-          {
-            "date": "2025-12-03",
-            "contributionCount": 0
-          },
-          {
-            "date": "2025-12-04",
-            "contributionCount": 1
-          },
-          {
-            "date": "2025-12-05",
-            "contributionCount": 2
-          },
-          {
-            "date": "2025-12-06",
-            "contributionCount": 0
-          }
-        ]
-      },
-      {
-        "contributionDays": [
-          {
             "date": "2025-12-07",
             "contributionCount": 1
           },
@@ -1697,10 +1665,18 @@
             "contributionCount": 0
           }
         ]
+      },
+      {
+        "contributionDays": [
+          {
+            "date": "2026-12-06",
+            "contributionCount": 0
+          }
+        ]
       }
     ]
   },
-  "calendarUpdated": "2026-12-05",
+  "calendarUpdated": "2026-12-06",
   "activity": {
     "commits": 1286,
     "prs": 233,
